@@ -1,0 +1,4 @@
+com/mycompany/rmi_project/RMI_project.class
+com/mycompany/rmi_project/GameServer.class
+com/mycompany/rmi_project/GameClient.class
+com/mycompany/rmi_project/GameInterface.class
